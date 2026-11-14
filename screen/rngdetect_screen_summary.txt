@@ -1,0 +1,7 @@
+rngdetect screen (CPU, default matchers, main index, --jobs 1) of the 100-row columns of the Source Data sheets, one CSV per sheet
+Fig_3g-h: 4 sequences screened, error=None, 0 hits
+Fig_4b: 5 sequences screened, error=None, 0 hits
+Supp_Fig_3j: 108 sequences screened, error=None, 2 hits
+   T826E + ATRi  numpy_legacy:normal:even seed 42 offset 0 n 74
+   T826E + ATRi  numpy_legacy:normal:even seed 42 offset 86 n 12
+Supp_Fig_4b: 5 sequences screened, error=None, 0 hits
