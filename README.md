@@ -12,6 +12,10 @@
 Shuyan Zhou, Yi Zhang, Zongzhu Li, Zhuqing Li, Patricia S. Latham, Yunxiao Meng, Wen Chen, Penghua Yang, Chunyan Hou, Junfeng Ma, Wenge Zhu. "And-1 coordinates with polymerase δ to regulate nucleotide excision repair and UVB-induced skin tumorigenesis". *Nature Communications* 16, 9313 (2025).
 DOI: [10.1038/s41467-025-64380-4](https://doi.org/10.1038/s41467-025-64380-4) · Europe PMC: [PMC12540712](https://europepmc.org/article/PMC/PMC12540712)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The values are in the Source Data workbook of the paper (`41467_2025_64380_MOESM8_ESM.xlsx`, kept locally in `sources/`), one sheet per figure panel. They are listed in the paper's own column names in [`Nature-Communications-2025-PMC12540712-10.1038--s41467-025-64380-4-and-1-uds-edu-levels.csv`](Nature-Communications-2025-PMC12540712-10.1038--s41467-025-64380-4-and-1-uds-edu-levels.csv) (100 rows × 11 columns: all of Fig 2h and all of Supp Fig 3j).
@@ -184,7 +188,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "This work was partially supported by funding from the National Institutes of Health (CA247684, CA258357, and CA184717 to W.Z.) and a grant from the McCormick Genomic and Proteomic Center."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
